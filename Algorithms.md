@@ -33,12 +33,12 @@ List of all algorithms:- (Edit it if you find anything missing)<br>
 10. Travelling Salesperson Problem<br>
 *<br>
 (d) Traversal and Search<br>
-11. Graphs<br>
+Graphs<br>
 -- Breadth First Search (BFS) and Traversal<br>
 -- Depth First Search (DFS) and Traversal<br>
 *<br>
 (e) Backtracking<br>
-11. 8-Queens Problem<br>
+11. <a href="https://github.com/ashumeow/AlgorithmsCPlusPlus14/wiki/Queen-Problem">8-Queens Problem</a><br>
 12. Sum of subsets<br>
 13. Graph coloring<br>
 14. Knapsack problem (2)<br>
