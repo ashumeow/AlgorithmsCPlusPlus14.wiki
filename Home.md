@@ -1,6 +1,6 @@
 Welcome to the wiki page!
 
-<a href="">**Algorithms**</a>
+<a href="https://github.com/ashumeow/DataStructAndAlgmCPlusPlus14/wiki/Algorithms">**Algorithms**</a>
 
-<a href="">**C++ meetup directory**</a>
+<a href="https://github.com/ashumeow/DataStructAndAlgmCPlusPlus14/wiki/C---meetup-directory">**C++ meetup directory**</a>
 
